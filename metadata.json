@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Open World: BMW Horror & Squad",
+  "description": "Explore a 3D open-world Bharat across Assam, Himalayas, Rajasthan, and Mumbai in a BMW M-Sport coupe with Horror Mode and live WebSocket Dost Squad multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
